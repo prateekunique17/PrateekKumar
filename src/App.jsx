@@ -1,50 +1,41 @@
-import React from 'react'
-import Navbar from './components/Navbar'
-import Hero from './components/Hero'
-import About from './components/About'
-import Projects from './components/Projects'
-import Skills from './components/Skills'
-import Achievements from './components/Achievements'
-import Contact from './components/Contact'
-import SEO from './components/seo' 
-import { motion } from 'framer-motion'
+import { useMemo } from 'react';
+import { portfolioData } from './data/portfolioData';
+import { useTheme } from './hooks/useTheme';
+import { useActiveSection } from './hooks/useActiveSection';
+import MainLayout from './layouts/MainLayout';
+import Hero from './components/Hero';
+import About from './components/About';
+import Experience from './components/Experience';
+import Projects from './components/Projects';
+import Achievements from './components/Achievements';
+import Certificates from './components/Certificates';
+import Skills from './components/Skills';
+import Education from './components/Education';
+import Contact from './components/Contact';
 
-const Divider = ({ text }) => (
-  <div className="brutalist-divider-marquee">
-    <motion.div
-      animate={{ x: ["0%", "-50%"] }}
-      transition={{ repeat: Infinity, ease: "linear", duration: 10 }}
-      style={{ display: 'flex', gap: '2rem' }}
-    >
-      {[...Array(20)].map((_, i) => (
-        <span key={i}>/// {text} </span>
-      ))}
-    </motion.div>
-  </div>
-);
+export default function App() {
+  const { theme, toggleTheme } = useTheme();
+  const sectionIds = useMemo(
+    () => portfolioData.navigation.map((item) => item.id),
+    []
+  );
+  const activeSection = useActiveSection(sectionIds);
 
-function App() {
   return (
-    <>
-      {/* Invisible SEO engine handles hidden metadata, titles, and project schemas */}
-      <SEO /> 
-      
-      <Navbar />
-      <main>
-        <Hero />
-        <Divider text="PRATEEK KUMAR" />
-        <About />
-        <Divider text="BUILD IN PUBLIC" />
-        <Projects />
-        <Divider text="TECH STACK" />
-        <Skills />
-        <Divider text="RECOGNITION" />
-        <Achievements />
-        <Divider text="AVAILABLE FOR WORK" />
-        <Contact />
-      </main>
-    </>
-  )
+    <MainLayout
+      theme={theme}
+      onToggleTheme={toggleTheme}
+      activeSection={activeSection}
+    >
+      <Hero />
+      <About />
+      <Experience />
+      <Projects />
+      <Achievements />
+      <Certificates />
+      <Skills />
+      <Education />
+      <Contact />
+    </MainLayout>
+  );
 }
-
-export default App
