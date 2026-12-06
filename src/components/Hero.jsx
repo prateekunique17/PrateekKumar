@@ -139,7 +139,7 @@ export default function Hero() {
               </a>
 
               <a
-                href={`mailto:${personal.email}`}
+                href={`mailto:${personal.email}?subject=Hello%20Prateek`}
                 className="inline-flex items-center gap-2 text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
               >
                 <Mail className="w-4 h-4 text-[var(--accent-highlight)]" />

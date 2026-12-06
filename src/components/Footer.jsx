@@ -46,7 +46,7 @@ export default function Footer() {
           </a>
 
           <a
-            href={`mailto:${personal.email}`}
+            href={`mailto:${personal.email}?subject=Hello%20Prateek`}
             aria-label="Send email"
             className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
           >

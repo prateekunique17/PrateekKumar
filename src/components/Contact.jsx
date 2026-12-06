@@ -224,7 +224,7 @@ export default function Contact() {
 
             <div className="divide-y divide-[var(--border-color)] border-y border-[var(--border-color)]">
               <a
-                href={`mailto:${personal.email}`}
+                href={`mailto:${personal.email}?subject=Hello%20Prateek`}
                 className="flex items-center justify-between gap-4 py-4 px-2 hover:bg-[var(--bg-card)] transition-colors group"
               >
                 <div className="flex items-center gap-3.5 min-w-0">

@@ -119,12 +119,12 @@
       rel="stylesheet"
     />
 
-    <!-- Apply saved theme before paint -->
+    <!-- Apply saved theme before paint (Dark / Black Academia default) -->
     <script>
       (function () {
         try {
           var saved = localStorage.getItem('portfolio-theme');
-          if (saved === 'dark') {
+          if (saved !== 'light') {
             document.documentElement.classList.add('dark');
           }
         } catch (e) {}
