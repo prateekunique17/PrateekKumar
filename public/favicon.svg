@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="10" fill="#171D25" />
+  <rect
+    x="4.5"
+    y="4.5"
+    width="55"
+    height="55"
+    rx="7"
+    stroke="#C2A875"
+    stroke-width="1.8"
+    stroke-opacity="0.85"
+  />
+  <text
+    x="31"
+    y="41.5"
+    text-anchor="middle"
+    fill="#E9E1D2"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="27"
+    font-weight="600"
+    letter-spacing="1"
+  >
+    PK
+  </text>
+  <path
+    d="M50 13C50.3 15.8 51.2 16.7 54 17C51.2 17.3 50.3 18.2 50 21C49.7 18.2 48.8 17.3 46 17C48.8 16.7 49.7 15.8 50 13Z"
+    fill="#C2A875"
+  />
+</svg>
