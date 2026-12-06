@@ -7,7 +7,7 @@ export const portfolioData = {
     intro:
       "Hi, I'm Prateek — a Computer Science student specializing in AI & Machine Learning. I like building products from start to finish: clear interfaces people enjoy using, paired with backends and AI features that solve real, everyday problems.",
     location: 'Chandigarh, India',
-    phone: '+91 98789 41009',
+    phone: '+91 98789 40109',
     email: 'prateekunique17@gmail.com',
     github: 'https://github.com/prateekunique17',
     githubLabel: 'github.com/prateekunique17',
@@ -482,10 +482,24 @@ export const portfolioData = {
   education: [
     {
       institution: 'Chitkara University',
+      level: 'Undergraduate Studies',
       location: 'Rajpura, Punjab',
       degree: 'B.E. Computer Science & Engineering',
       specialization: 'Artificial Intelligence & Machine Learning',
-      expectedGraduation: '2029',
+      period: 'Expected graduation: 2029',
+    },
+    {
+      institution: 'SD SR Sec School',
+      level: 'Senior Secondary',
+      stream: 'Non-Medical',
+      degree: 'Class 12th',
+      period: '2023 – 2025',
+    },
+    {
+      institution: 'Saupins School',
+      level: 'Secondary School',
+      degree: 'Class 10th',
+      period: '2011 – 2023',
     },
   ],
 };

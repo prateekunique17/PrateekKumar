@@ -1,13 +1,13 @@
-import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
-import { motion } from 'framer-motion';
-import { portfolioData } from '../data/portfolioData';
+import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
+import { motion } from "framer-motion";
+import { portfolioData } from "../data/portfolioData";
 
 export default function Footer() {
   const { personal } = portfolioData;
   const currentYear = new Date().getFullYear();
 
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
@@ -18,7 +18,7 @@ export default function Footer() {
             {personal.name}
           </p>
           <p className="text-xs text-[var(--text-secondary)]">
-            &copy; {currentYear} {personal.name}. Designed &amp; built in {personal.location}.
+            &copy;Designed &amp; built by {personal.name}.
           </p>
         </div>
 
