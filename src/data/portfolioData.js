@@ -5,7 +5,7 @@ export const portfolioData = {
     title: 'Full Stack AI Engineer',
     headline: 'I enjoy turning practical ideas into useful web apps and AI tools.',
     intro:
-      "Hi, I'm Prateek — a Computer Science student specializing in AI & Machine Learning. I like building products from start to finish: clear interfaces people enjoy using, paired with backends and AI features that solve real, everyday problems.",
+      "Hi, I'm Prateek. A Computer Science student specializing in AI & Machine Learning. I like building products from start to finish: clear interfaces people enjoy using, paired with backends and AI features that solve real, everyday problems.",
     location: 'Chandigarh, India',
     phone: '+91 98789 40109',
     email: 'prateekunique17@gmail.com',
@@ -34,8 +34,8 @@ export const portfolioData = {
       'Good software starts with a clear problem, stays simple for the person using it, and gets better each time you build it.',
     paragraphs: [
       "I'm studying Computer Science & Engineering with a focus on Artificial Intelligence & Machine Learning at Chitkara University in Rajpura, Punjab (graduating in 2029), and I'm based in Chandigarh.",
-      "During my web development internships at Skillcraft and InAmigos, I learned what it takes to build for real businesses — designing reusable React components from scratch, connecting live data through REST APIs, and making sure small-business sites like cafés and watch stores work smoothly on every screen.",
-      "Outside of internships and helping build the web platform for Evolve AI (our university AI society), I spend most of my free time building complete side projects on my own and testing ideas at hackathons — from career prep and healthcare queues to personal finance apps.",
+      "During my web development internships at Skillcraft and InAmigos, I learned what it takes to build for real businesses designing reusable React components from scratch, connecting live data through REST APIs, and making sure small-business sites like cafés and watch stores work smoothly on every screen.",
+      "Outside of internships and helping build the web platform for Evolve AI (our university AI society), I spend most of my free time building complete side projects on my own and testing ideas at hackathons from career prep and healthcare queues to personal finance apps.",
     ],
     notes: [
       {
