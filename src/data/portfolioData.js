@@ -85,7 +85,7 @@ export const portfolioData = {
     {
       id: 'evolve-ai',
       role: 'Technical Team Member',
-      organization: 'Evolve AI, University AI Society',
+      organization: 'Evolve AI',
       duration: 'Nov 2025',
       type: 'University Society',
       summary:
